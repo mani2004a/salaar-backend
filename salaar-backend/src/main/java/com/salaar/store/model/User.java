@@ -38,4 +38,7 @@ public class User {
     void prePersist() {
         this.createdAt = LocalDateTime.now();
     }
+    public Long getId() {
+        return id;
+    }
 }
